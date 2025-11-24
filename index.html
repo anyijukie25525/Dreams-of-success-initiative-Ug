@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreams of success Initiative Uganda</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="wrap">
+     <header>
+        <div class="header-left">
+            <a href="#">
+            <img src="Dreamslogo.JPG" alt="Dreams logo">
+        
+            </a>
+            <div class="divider hide-mobile"></div>
+            <a href="#" class="home hide-mobile">Home</a>
+        </div>
+
+        <nav>
+            <a href="#" class="menu-option hide-desktop">
+                <img src="menu.jpg" alt="Open menu">
+            </a>
+            <ul>
+                <li class="hide-desktop">
+                    <a href="#" class="menu-close">
+                        <img src="close.jpg" alt="Close menu">
+                    </a>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact us</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Projects</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    </div>
+    <main>
+        <h1>Dreams of Success Initiative Uganda</h1>
+        <p>Dreams of Success Initiative Uganda (DSIU) is a non-governmental organization dedicated to empowering underprivileged communities through education, healthcare, and sustainable development projects. Our mission is to create opportunities for individuals to improve their quality of life and achieve their full potential.</p>
+        <p>Founded in 2010, DSIU has been actively involved in various
+    </main>
+
+    <div class="photo-container">
+    <img src="dreams_photo1.jpg" alt="Dreams image">
+    </div>
+<script>
+    const menu = document.querySelector('nav ul');
+    const menuBtn = document.querySelector('.menu-option');
+    const closeBtn = document.querySelector('.menu-close');
+
+    menuBtn.addEventListener('click', () => {
+        menu.classList.add('open');
+    });
+     closeBtn.addEventListener('click', () => {
+        menu.classList.remove('open');     
+    }); 
+</script>
+
+</body>
+</html>

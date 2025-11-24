@@ -1,0 +1,110 @@
+.hide-mobile {
+    display: none;
+}
+body {
+    background-color: rgb(241, 224, 224);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+}
+.wrap {
+    margin: 2em;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+nav ul {
+    background: white;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    margin: 0;
+    list-style-type: none;
+    width: 40%;
+    text-align: right;
+    padding: 2em;
+    transform: translate(100%);
+    transition: transform 1s ease-in-out;
+}
+nav ul li {
+    margin: 1em 0;
+}
+nav ul li:nth-of-type(1) {
+    margin-top: 2em;
+}
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: rgb(150, 75, 75);
+}
+.open {
+    transform: translate(0%);
+}
+h1, p {
+    text-align: center;
+    margin: 1em;
+}
+p {
+    margin: 0em 5em;
+    color: green;
+    text-decoration:aqua;
+}
+.photo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    flex-wrap: wrap;
+    margin: 2em auto;
+    
+}
+@media (min-width: 768px) {
+    .wrap {
+        margin: 0 4em;
+    }
+    .hide-desktop {
+        display: none;
+    }
+    .hide-mobile {
+        display: block;
+    }
+    .header-left {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1em;
+        
+        .divider {
+            height: 50px;
+            width: 1px;
+            border-right: 1px solid gray;
+        }
+        
+        a {
+            text-decoration: none;
+            color: rgb(255, 0, 0);
+            font-size: 1.2rem;
+        }
+    } 
+    
+    nav ul {
+        position: fixed;
+        height: auto;
+        width: auto;
+        background: none;
+        transform: translatex(0%);
+        display: flex;
+        gap: 2em;
+    }
+}
